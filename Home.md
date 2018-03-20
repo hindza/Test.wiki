@@ -59,9 +59,9 @@ log.info(Request3)
 def Assertion3 = testRunner.testCase.testSteps["FA1-F1-STAR-COFF"].addAssertion("Contains")
 Assertion3.setToken(Request3)
 
-...
-...
-...
+etc.
+etc.
+etc.
 
 ```
 
